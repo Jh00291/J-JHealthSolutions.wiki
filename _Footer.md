@@ -1,6 +1,8 @@
 # J-J Health Solutions Product Backlog
 
-This product backlog is organized by four-week sprints for the healthcare system project.
+# Group Members
+Jacob Haas: jh00291@my.westga.edu
+Jason Nunez: jn00041@my.westga.edu
 
 ---
 
