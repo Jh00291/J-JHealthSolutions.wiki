@@ -1,6 +1,6 @@
 # J-J Health Solutions Product Backlog
 
-# Group Members
+### Group Members
 Jacob Haas: jh00291@my.westga.edu
 Jason Nunez: jn00041@my.westga.edu
 
