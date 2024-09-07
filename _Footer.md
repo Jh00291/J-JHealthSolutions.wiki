@@ -1,7 +1,7 @@
 # J-J Health Solutions Product Backlog
 
 ### Group Members
-Jacob Haas: jh00291@my.westga.edu
+Jacob Haas: jh00291@my.westga.edu  
 Jason Nunez: jn00041@my.westga.edu
 
 ---
@@ -11,17 +11,17 @@ Jason Nunez: jn00041@my.westga.edu
 ### **Priority 1 (Sprint 1)**
 
 #### As a Nurse
-| I want to…                               | So that…                                                                                   |
-|------------------------------------------|--------------------------------------------------------------------------------------------|
-| Login                                    | I can access the health system.                                                            |
-| Create a patient                         | So we can store the patient’s info.                                                        |
-| Search for patient by Name or ID         | Quickly retrieve their information.                                                        |
-| Edit Patient Information                 | Keep records up to date.                                                                   |
+| I want to…                               | So that…                                                                                   | Issue                                                                 |
+|------------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| [Login](https://github.com/Jh00291/J-JHealthSolutions/issues/1) | I can access the health system.                                                            | [#1](https://github.com/Jh00291/J-JHealthSolutions/issues/1)          |
+| [Create a patient](https://github.com/Jh00291/J-JHealthSolutions/issues/2) | So we can store the patient’s info.                                                        | [#2](https://github.com/Jh00291/J-JHealthSolutions/issues/2)          |
+| [Search for patient by Name or ID](https://github.com/Jh00291/J-JHealthSolutions/issues/3) | Quickly retrieve their information.                                                        | [#3](https://github.com/Jh00291/J-JHealthSolutions/issues/3)          |
+| [Edit Patient Information](https://github.com/Jh00291/J-JHealthSolutions/issues/4) | Keep records up to date.                                                                   | [#4](https://github.com/Jh00291/J-JHealthSolutions/issues/4)          |
 
 #### As an Administrator
-| I want to…                               | So that…                                                                                   |
-|------------------------------------------|--------------------------------------------------------------------------------------------|
-| Login                                    | I can access the system and perform administrative tasks.                                  |
+| I want to…                               | So that…                                                                                   | Issue                                                                 |
+|------------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| [Login](https://github.com/Jh00291/J-JHealthSolutions/issues/1) | I can access the system and perform administrative tasks.                                  | [#1](https://github.com/Jh00291/J-JHealthSolutions/issues/1)          |
 
 ---
 
@@ -30,11 +30,11 @@ Jason Nunez: jn00041@my.westga.edu
 ### **Priority 2 (Sprint 2)**
 
 #### As a Nurse
-| I want to…                               | So that…                                                                                   |
-|------------------------------------------|--------------------------------------------------------------------------------------------|
-| Flag a patient as inactive               | Restrict their ability to book appointments.                                               |
-| Add a new appointment for a patient      | Schedule their visit with a doctor.                                                        |
-| Perform routine health checks            | Record necessary health data during visits (blood pressure, temperature, etc.).            |
+| I want to…                               | So that…                                                                                   | Issue                                                                 |
+|------------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| [Flag a patient as inactive](https://github.com/Jh00291/J-JHealthSolutions/issues/5) | Restrict their ability to book appointments.                                               | [#5](https://github.com/Jh00291/J-JHealthSolutions/issues/5)          |
+| [Add a new appointment for a patient](https://github.com/Jh00291/J-JHealthSolutions/issues/6) | Schedule their visit with a doctor.                                                        | [#6](https://github.com/Jh00291/J-JHealthSolutions/issues/6)          |
+| [Perform routine health checks](https://github.com/Jh00291/J-JHealthSolutions/issues/7) | Record necessary health data during visits (blood pressure, temperature, etc.).            | [#7](https://github.com/Jh00291/J-JHealthSolutions/issues/7)          |
 
 ---
 
@@ -43,11 +43,11 @@ Jason Nunez: jn00041@my.westga.edu
 ### **Priority 3 (Sprint 3)**
 
 #### As a Nurse
-| I want to…                               | So that…                                                                                   |
-|------------------------------------------|--------------------------------------------------------------------------------------------|
-| Order lab tests for a patient            | Ensure the required tests are performed based on the doctor’s instructions.                |
-| View and edit lab test results           | Record the outcomes of the tests.                                                          |
-| Enter a final diagnosis                  | Complete the visit record.                                                                 |
+| I want to…                               | So that…                                                                                   | Issue                                                                 |
+|------------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| [Order lab tests for a patient](https://github.com/Jh00291/J-JHealthSolutions/issues/8) | Ensure the required tests are performed based on the doctor’s instructions.                | [#8](https://github.com/Jh00291/J-JHealthSolutions/issues/8)          |
+| [View and edit lab test results](https://github.com/Jh00291/J-JHealthSolutions/issues/9) | Record the outcomes of the tests.                                                          | [#9](https://github.com/Jh00291/J-JHealthSolutions/issues/9)          |
+| [Enter a final diagnosis](https://github.com/Jh00291/J-JHealthSolutions/issues/10) | Complete the visit record.                                                                 | [#10](https://github.com/Jh00291/J-JHealthSolutions/issues/10)        |
 
 ---
 
@@ -56,7 +56,7 @@ Jason Nunez: jn00041@my.westga.edu
 ### **Priority 4 (Sprint 4)**
 
 #### As an Administrator
-| I want to…                               | So that…                                                                                   |
-|------------------------------------------|--------------------------------------------------------------------------------------------|
-| View all visit records                   | Analyze clinic performance.                                                                |
-| Query visits within a date range         | Generate reports.                                                                          |
+| I want to…                               | So that…                                                                                   | Issue                                                                 |
+|------------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
+| [View all visit records](https://github.com/Jh00291/J-JHealthSolutions/issues/12) | Analyze clinic performance.                                                                | [#12](https://github.com/Jh00291/J-JHealthSolutions/issues/12)        |
+| [Query visits within a date range](https://github.com/Jh00291/J-JHealthSolutions/issues/13) | Generate reports.                                                                          | [#13](https://github.com/Jh00291/J-JHealthSolutions/issues/13)        |
