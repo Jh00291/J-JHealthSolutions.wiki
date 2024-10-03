@@ -60,3 +60,7 @@ Jason Nunez: jn00041@my.westga.edu
 |------------------------------------------|--------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
 | [View all visit records](https://github.com/Jh00291/J-JHealthSolutions/issues/12) | Analyze clinic performance.                                                                | [#12](https://github.com/Jh00291/J-JHealthSolutions/issues/12)        |
 | [Query visits within a date range](https://github.com/Jh00291/J-JHealthSolutions/issues/13) | Generate reports.                                                                          | [#13](https://github.com/Jh00291/J-JHealthSolutions/issues/13)        |
+
+
+Relational Schema Diagram
+
